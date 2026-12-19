@@ -568,7 +568,6 @@ jdk/jfr/event/oldobject/TestShenandoah.java                     8342951 generic-
 jdk/jfr/event/runtime/TestResidentSetSizeEvent.java             8309846 aix-ppc64
 jdk/jfr/jvm/TestWaste.java                                      8371630 generic-all
 jdk/jfr/event/oldobject/TestZ.java                              8375615 generic-all
-jdk/jfr/event/oldobject/TestEmergencyDumpAtOOM.java             8385942 linux-all
 
 ############################################################################
 
@@ -583,6 +582,8 @@ jdk/internal/platform/docker/TestLimitsUpdating.java 8390823 linux-all
 ############################################################################
 
 # jdk_foreign
+
+java/foreign/TestStubAllocFailure.java 8399111 linux-aarch64
 
 ############################################################################
 # Client manual tests
